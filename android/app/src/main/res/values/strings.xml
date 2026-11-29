@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CounterAPP</string>
+    <string name="title_activity_main">CounterAPP</string>
+    <string name="package_name">com.tahmid.counter</string>
+    <string name="custom_url_scheme">com.tahmid.counter</string>
+</resources>
